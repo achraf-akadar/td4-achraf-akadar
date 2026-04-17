@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>   
+    <meta charset="UTF-8">
+    <title>tp 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="box w1" >
+            <img src="photo1.png" alt="image1">
+            <h2>Title: the digital overlord</h2>
+            <p>A lone silhouette faces a colossal cybernetic mind within a neon-lit data landscape. This scene captures the awe-inspiring moment human curiosity meets the infinite power of artificial consciousness.</p>
+            <button>boutton 1</button>
+        </div>
+        <div class="box w2">
+            <img src="photo2.png" alt="image2">
+            <h2>Title: Mind and Machine </h2>
+            <p>Meeting our reflection in the code. A conversation across the digital divide.</p>
+            <button>boutton 2</button>
+        </div>
+        <div class="box w3">
+            <img src="photo3.png" alt="image3">
+            <h2>Title: The Digital Justice</h2>
+            <p>A professional interface showcasing the integration of Artificial Intelligence in the legal and corporate world. Through glowing icons of scales, gavels, and digital handshakes, it illustrates a future where IA streamlines law, cloud security, and ethical agreements.</p>
+            <button>boutton 3</button>
+        </div>
+         <div class="box w4" >
+            <img src="phot1.png" alt="image1">
+            <h2>Title: AI in Education</h2>
+            <p>A charming illustration of a small, white robot, detailed with futuristic blue accents, engrossed in reading a large red book. It sits on a wooden surface against a blurred background of filled bookshelves, illuminated by a warm glow.</p>
+            <button>boutton 4</button>
+        </div>
+        <div class="box w5">
+            <img src="photo5.png.JPG" alt="image2">
+            <h2>Title: Nature</h2>
+            <p>A beautiful natural landscape featuring a clear, shallow river flowing gently through a lush green valley. Tall, slender poplar trees line the banks, their leaves shimmering under the bright sunlight, while the surrounding hills and vibrant vegetation create a peaceful, untouched atmosphere. It's a perfect snapshot of nature's tranquility.</p>
+            <button>boutton 5</button>
+        </div>
+        <div class="box w6">
+            <img src="photo6.png.JPG" alt="image3">
+            <h2>Title: Fortress</h2>
+            <p>A striking view of a traditional Moroccan Kasbah, showcasing its iconic earth-toned clay walls and defensive towers against a deep blue sky. The ancient architecture, with its textured surface and small windows, is framed by the silhouette of dry desert branches in the foreground, highlighting the enduring beauty of heritage in a rugged environment</p>
+            <button>boutton 6</button>
+        </div>
+    </div>
+</body>
+</html>
+
+
+.box{
+    background-color: rgb(173, 187, 187);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+.box img{
+    max-width: 200px;
+    height: 200px;
+    border-radius: 5px;
+}
+.box:hover{
+    transform: scale(1.05);
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:100px;
+}
+.w1 {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;   
+}
+.w2 {
+    grid-column: 2 / 4;
+    grid-row: 1 / 2;    
+}
+.w3 {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+}
+.w4 {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;   
+}
+.w5 {
+    grid-column: 3 / 4;
+    grid-row: 2 / 3;    
+}
+.w6 {
+    grid-column: 1 / 4;
+    grid-row: 3 / 4; 
+}
+h2{
+    color: brown;
+    font-style: italic;
+    
+}
+
